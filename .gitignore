@@ -1,0 +1,10 @@
+# 本地真实配置（含 WiFi 密码），不要提交；请改用 config.example.h
+config.h
+
+# Arduino / 系统产物
+build/
+*.elf
+*.map
+.DS_Store
+Thumbs.db
+.vscode/
